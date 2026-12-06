@@ -1,0 +1,89 @@
+# MooBox LM Web UI
+
+MooBox LM is the model library that comes with MooBox. It opens in its own browser tab and shows your LoRAs, checkpoints
+and embeddings with their pictures. You can find and download new models, keep recipes and wildcard lists, and send a
+model into your ComfyUI workflow with one click.
+
+![MooBox LM showing a library of LoRAs with the base model quick filter and the quick view panel](https://raw.githubusercontent.com/fazed/comfyui-moobox/master/docs/screenshots/lm-ui.png)
+
+The models and pictures in this screenshot are credited in the [README](https://github.com/fazed/comfyui-moobox#readme).
+
+## Open it
+
+- Click the **MooBox LM** button (the box logo) in ComfyUI's top bar, or
+- type your ComfyUI address followed by `/lm-ui/`, for example `http://127.0.0.1:8188/lm-ui/`.
+
+It starts on your LoRAs. The first time, it shows the folders it found and asks where to keep model information: next to
+your models, or in one folder. Then press **Start scan**.
+
+MooBox LM is on by default; `MOOBOX_MANAGER=0` switches it off.
+
+## A short tour
+
+| Page | Address | What it is for |
+| --- | --- | --- |
+| LoRAs | `/lm-ui/loras` | Browse and manage your LoRAs, and send them to ComfyUI. |
+| Checkpoints | `/lm-ui/checkpoints` | Your checkpoints and diffusion models. |
+| Embeddings | `/lm-ui/embeddings` | Your embeddings (textual inversions). |
+| Other models | `/lm-ui/other` | VAE, upscalers, text encoders, CLIP vision and ControlNet models. Switch on in Settings. |
+| Workflows | `/lm-ui/workflows` | Your saved ComfyUI workflows: open them in ComfyUI and save changes back. Switch on in Settings. |
+| Wildcards | `/lm-ui/wildcards` | Your wildcard lists: import, edit or create them and switch them on or off. Switch on in Settings. |
+| Recipes | `/lm-ui/recipes` | Pictures with the LoRAs and settings that made them. |
+| Search | `/lm-ui/search` | Search results from all your models and recipes. Press `/` anywhere to search. |
+| Downloads | `/lm-ui/downloads` | Your downloads: pause, resume or cancel them. |
+| Updates | `/lm-ui/updates` | Newer versions on Civitai of models you have. |
+| Settings | `/lm-ui/settings` | All settings, backups, where model information is kept, and About. |
+| Statistics | `/lm-ui/stats` | How many models you have and which ones you use most. |
+| Assistant | `/lm-ui/assistant` | Chat with an AI service you set up about your library (optional). |
+| Diagnostics | `/lm-ui/doctor` | Check your setup, repair the model list, make a support file. |
+
+### The library pages
+
+- Cards or a list, browse by folder, filter by base model or tag, sort by name, date, size or how often you use a model.
+- A row of **base model** chips (with the number of models each) sits above the grid. Click one to filter; the rest are
+  under **More**. Switch the row off in **View**.
+- Turn on **Quick view** and click a model to see its picture, base model, folder, size and usage next to the list. Open
+  the full details to change its name, base model, tags, notes or picture.
+- Move, rename and delete models. A delete can be undone.
+- The bar at the bottom shows a running scan, how many models you see, your selection and your downloads. **NSFW shown**
+  in that bar hides models with a mature Civitai rating.
+
+### Send to ComfyUI
+
+1. Open your workflow in ComfyUI with a [LoRA Loader (MooBox)](LoRA-Loader) (or
+   [LoRA Loader + Triggers](LoRA-Loader-Triggers)) in it, and click into that tab once.
+2. In MooBox LM, click **Send to ComfyUI** on a LoRA. It is added to the loader; if it was already there it is switched on
+   with the new strength. Shift+click replaces all LoRAs in the loader.
+
+A checkpoint, VAE or upscaler goes into the matching loader node, such as [Load Checkpoint (MooBox)](Load-Checkpoint). An
+embedding goes into your prompt. To send prompts to one of your own text nodes, right-click it in ComfyUI and choose
+**Mark as > Send Prompt Target**. **Copy LoRA syntax** copies text like `<lora:my_style:0.8>`.
+
+### Recipes
+
+A recipe is a picture together with how it was made. Pictures saved with
+[Save Image Advanced (MooBox)](Save-Image-Advanced) or [Save Image (MooBox)](Save-Image) already hold everything a recipe
+needs: open **Recipes**, click **Import** and choose the picture. Later, **Send to ComfyUI** puts its LoRAs back in your
+loader, or **Load workflow in ComfyUI** opens the saved workflow in a new tab (this needs the workflow inside the picture,
+which only Save Image Advanced embeds).
+
+### Wildcards
+
+See [Wildcards](Wildcards) for the list formats, switching lists on and the editor.
+
+## The browser extension
+
+**MooBox LM Companion** is a separate browser extension:
+[fazed/moobox-lm-companion](https://github.com/fazed/moobox-lm-companion). While you browse Civitai it shows which model
+versions you already have, lets you start a download in MooBox LM, and can send a model to ComfyUI.
+
+## Privacy
+
+MooBox LM only goes online when you ask for something, such as a look-up or a download, or when you switch on a setting
+that does so. It contacts only the model sites (Civitai, CivArchive, Hugging Face, ModelScope, OpenModelDB) and, for the
+optional AI features, the address you set. It sends no usage data. It never changes your existing model files.
+
+## More
+
+The README has the full feature list, the settings at a glance and the setup steps:
+[README](https://github.com/fazed/comfyui-moobox#readme).

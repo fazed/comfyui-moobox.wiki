@@ -1,0 +1,1 @@
+MooBox is free to use under the MIT licence. Source and issues: [fazed/comfyui-moobox](https://github.com/fazed/comfyui-moobox). Credits are in the [README](https://github.com/fazed/comfyui-moobox#credits-and-licence).
