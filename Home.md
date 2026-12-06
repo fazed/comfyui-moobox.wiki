@@ -65,6 +65,15 @@ The category is the folder in ComfyUI's node menu. The node ID is the name you u
 - [MooBox LM web UI](MooBox-LM-Web-UI)
 - [Troubleshooting and FAQ](Troubleshooting)
 
+### Advanced
+
+- [Settings and environment variables](Settings-and-Environment): the settings file and `MOOBOX_*` variables.
+- [Download with aria2c](Download-with-aria2c)
+- [Metadata storage](Metadata-Storage): keep model information in one folder.
+- [LoRA loader in API prompts](LoRA-Loader-in-API-Prompts)
+- [Convert old workflows](Convert-Old-Workflows)
+- [Technical notes](Technical-Notes)
+
 ## What you need
 
 - A recent ComfyUI with the V3 node API. MooBox follows ComfyUI 0.46.4 and its frontend 1.59.6; older versions are not tested.

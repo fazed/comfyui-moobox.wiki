@@ -47,6 +47,15 @@
 - [Wildcards](Wildcards)
 - [Troubleshooting and FAQ](Troubleshooting)
 
+**Advanced**
+
+- [Settings and environment](Settings-and-Environment)
+- [Download with aria2c](Download-with-aria2c)
+- [Metadata storage](Metadata-Storage)
+- [LoRA loader in API prompts](LoRA-Loader-in-API-Prompts)
+- [Convert old workflows](Convert-Old-Workflows)
+- [Technical notes](Technical-Notes)
+
 **MooBox LM**
 
 - [MooBox LM web UI](MooBox-LM-Web-UI)
