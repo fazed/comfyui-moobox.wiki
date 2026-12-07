@@ -1,6 +1,6 @@
 # MooBox LM Web UI
 
-MooBox LM is the model library that comes with MooBox. It opens in its own browser tab and shows your LoRAs, checkpoints
+MooBox LM is the model library that comes with MooBox. It opens inside ComfyUI, or in a browser tab of its own, and shows your LoRAs, checkpoints
 and embeddings with their pictures. You can find and download new models, keep recipes and wildcard lists, and send a
 model into your ComfyUI workflow with one click.
 
@@ -10,8 +10,17 @@ The models and pictures in this screenshot are credited in the [README](https://
 
 ## Open it
 
-- Click the **MooBox LM** button (the box logo) in ComfyUI's top bar, or
+- Click the **MooBox LM** button (the box logo) in ComfyUI's top bar. It opens MooBox LM as an **overlay** on top of the canvas. The arrow next to the button
+  lets you pick **Overlay on the canvas**, **Sidebar panel** or **New browser tab** each time and marks the one the button uses, or
+- open the **MooBox LM** tab in ComfyUI's sidebar for the compact layout next to the canvas; drag the edge of the sidebar to make it wider, or
 - type your ComfyUI address followed by `/lm-ui/`, for example `http://127.0.0.1:8188/lm-ui/`.
+
+The overlay closes with its close button, a click next to it, or the button again. Escape closes it while the overlay itself has the focus; inside MooBox LM,
+Escape belongs to its own dialogs. Opening a workflow from the Workflows page closes the overlay so you see the workflow. Overlay and sidebar open on the page you
+last had open in that browser tab. **Open in a browser tab** (in the status bar, or under **More** in the compact layout) opens the current page in a tab of its own.
+
+To change what the button does, go to **Settings > MooBox > MooBox LM > The MooBox LM button opens** and choose **Overlay**, **Sidebar** or **New tab**.
+The commands **Toggle MooBox LM overlay** and **Open MooBox LM in a new browser tab** can be given a key in ComfyUI's keybinding settings.
 
 It starts on your LoRAs. The first time, it shows the folders it found and asks where to keep model information: next to
 your models, or in one folder. Then press **Start scan**.

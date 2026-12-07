@@ -5,7 +5,11 @@
 **There is no MooBox LM button, or you see "MooBox LM is not running".**
 MooBox LM is switched off or did not start. Check that the environment variable `MOOBOX_MANAGER` is not set to `0`,
 restart ComfyUI and look for an error about `comfyui-moobox` in the ComfyUI window. With the classic menu
-(`Comfy.UseNewMenu` = Disabled) the button sits in the floating menu.
+(`Comfy.UseNewMenu` = Disabled) the button, with its arrow, sits in the floating menu.
+
+**The MooBox LM overlay or sidebar panel stays empty.**
+Behind a reverse proxy, the proxy may forbid pages in a frame (`X-Frame-Options: DENY` or a `frame-ancestors 'none'` policy). Allow the same origin there,
+or set **Settings > MooBox > MooBox LM > The MooBox LM button opens** to **New tab**.
 
 **"No LoRA node found in an open ComfyUI workflow".**
 Open a workflow with a [LoRA Loader (MooBox)](LoRA-Loader) that is not bypassed. Click into its tab and send again. Or use
