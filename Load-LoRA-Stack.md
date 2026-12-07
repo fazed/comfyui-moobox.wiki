@@ -27,17 +27,33 @@ without MooBox LM and gives the same result later.
 1. In MooBox LM open **Preset Stacks**, make a stack and add LoRAs. Use **Add to preset stack** in a LoRA's menu, or
    **Save as preset stack** in the send tray.
 2. Open a row's **words** to switch trigger word groups and single words on or off. Every change is saved at once.
-3. In ComfyUI add Load LoRA Stack and press **Choose**. Connect `model` and `clip`, or leave them empty and connect
-   `LORA_STACK` to the `lora_stack` input of a loader.
+3. In ComfyUI add Load LoRA Stack and press **Choose**, then wire it up in one of the two ways below.
 4. Press **Refresh from MooBox LM** after you changed the stack; the node does not change before that. **Edit** opens the
    stack in MooBox LM in a new tab.
+
+### A. The stack node loads the LoRAs
+
+Connect `model` and `clip` from your checkpoint loader. Use the `MODEL` and `CLIP` outputs of this node from there on
+(for the sampler and the CLIP encode), and send `trigger_words` to your prompt. You do not need `LORA_STACK`.
+
+To use several stacks, chain them: `MODEL` and `CLIP` of the first node go into `model` and `clip` of the next.
+
+### B. A loader applies the stack
+
+Leave `model` and `clip` empty and connect `LORA_STACK` to the `lora_stack` input of a [LoRA Loader](LoRA-Loader) or
+[LoRA Loader + Triggers](LoRA-Loader-Triggers). That loader applies the stack first, then its own list, so use this when the
+workflow also has LoRAs of its own in a loader. Use only the `MODEL` and `CLIP` of the loader.
+
+Without `model` and `clip` this node loads nothing, so its `MODEL` and `CLIP` outputs are empty: do not connect them.
+Chain several stack nodes by passing `LORA_STACK` from one to the `lora_stack` input of the next. A connected `lora_stack` is
+passed on first and not applied by the stack node itself.
+
+**Pick one way per stack.** If `model` and `clip` are connected and `LORA_STACK` also goes into a loader, the LoRAs are applied twice.
 
 ## Tips and pitfalls
 
 - When the workflow loads, the node compares its copy once: **changed in library**, **not in library** (deleted) or
   **missing** (a LoRA file is not found). Nothing changes until you press Refresh.
-- If you connect `model` and `clip` here and also send `LORA_STACK` into a loader, the LoRAs are applied **twice**. Leave
-  `model` and `clip` empty in that case.
 - **Trigger words are chosen in MooBox LM, not in the node or the loaders.** The loaders that take `lora_stack` output the
   same words for the stack's LoRAs as this node, and you cannot change them there. There is no per-workflow override. To
   use other words in one workflow, change them on the Preset Stacks page and press Refresh, use a copy of the stack, or
