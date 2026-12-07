@@ -29,6 +29,7 @@ MooBox LM is on by default; `MOOBOX_MANAGER=0` switches it off.
 | Workflows | `/lm-ui/workflows` | Your saved ComfyUI workflows: open them in ComfyUI and save changes back. Switch on in Settings. |
 | Wildcards | `/lm-ui/wildcards` | Your wildcard lists: import, edit or create them and switch them on or off. Switch on in Settings. |
 | Recipes | `/lm-ui/recipes` | Pictures with the LoRAs and settings that made them. |
+| Preset Stacks | `/lm-ui/stacks` | Named sets of LoRAs with their strengths and trigger word choices. Send a whole set to a loader or use it with [Load LoRA Stack](Load-LoRA-Stack). |
 | Search | `/lm-ui/search` | Search results from all your models and recipes. Press `/` anywhere to search. |
 | Downloads | `/lm-ui/downloads` | Your downloads: pause, resume or cancel them. |
 | Updates | `/lm-ui/updates` | Newer versions on Civitai of models you have. |

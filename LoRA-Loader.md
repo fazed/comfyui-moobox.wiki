@@ -14,6 +14,7 @@ MooBox LM running you also get pictures, details and the **Add** picker.
 | `loras` | LoRA list (widget) | `[]` | The list of LoRAs, shown as cards. Stored as JSON text (see API below). |
 | `clip` | CLIP | | Optional. The CLIP to put the LoRAs on. |
 | `family` | choice: `Any`, `SDXL`, `Anima`, `Krea 2`, `MOSS`, `Unknown` | `Any` | Optional, no socket. Only show LoRAs of this model family in the search, read from the file header. SDXL also covers Illustrious, NoobAI, Pony and SD 1.5. `Unknown` lists files that match no family. It is a search filter only; LoRAs already added stay. |
+| `lora_stack` | LORA_STACK | | Optional, the last socket. LoRAs of a [Load LoRA Stack](Load-LoRA-Stack) node, applied first with the strengths of the stack. Their words in `trigger_words` follow the choices saved in the stack. You cannot change them here, and there is no per-workflow override (see [Load LoRA Stack](Load-LoRA-Stack)). |
 
 | Output | Type | What it gives |
 | --- | --- | --- |

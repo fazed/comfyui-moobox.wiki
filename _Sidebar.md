@@ -8,6 +8,7 @@
 - [LoRA Loader](LoRA-Loader)
 - [Trigger Words](Trigger-Words)
 - [LoRA Loader + Triggers](LoRA-Loader-Triggers)
+- [Load LoRA Stack](Load-LoRA-Stack)
 - [Image Compare](Image-Compare)
 
 **MooBox/Prompt**

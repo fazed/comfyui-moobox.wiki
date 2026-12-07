@@ -12,6 +12,7 @@ own trigger words as pills. Click them on or off, give them a weight or type you
 | `clip` | CLIP | | Optional. The CLIP to put the LoRAs on. |
 | `family` | choice: `Any`, `SDXL`, `Anima`, `Krea 2`, `MOSS`, `Unknown` | `Any` | Optional, no socket. Search filter by model family, as in the [LoRA Loader](LoRA-Loader). |
 | `default_active` | boolean | on | Optional. Whether word groups you have not touched start on or off. Choices you made are kept. |
+| `lora_stack` | LORA_STACK | | Optional, the last socket. LoRAs of a [Load LoRA Stack](Load-LoRA-Stack) node. They are applied first, with the strengths of the stack, then your own list. Their trigger words follow the choices made in the stack (see the tips below). |
 
 | Output | Type | What it gives |
 | --- | --- | --- |
@@ -48,6 +49,7 @@ If a second LoRA is switched off on its card, its words are dimmed and left out 
 - `default_active` is **on** here (it is off in the separate Trigger Words node).
 - The choices are stored per LoRA in the `loras` value, so removing a LoRA forgets them.
 - An entry saved without words gets the words read from its file after the first run.
+- The trigger words of LoRAs that come in through `lora_stack` follow the choices saved in the stack (made on the Preset Stacks page of MooBox LM). **You cannot change them in this node**, and there is no per-workflow override: change them in MooBox LM and press **Refresh** in the stack node, use a copy of the stack, or filter the words with [Trigger Words](Trigger-Words). The pills on the cards are only for LoRAs in this node's own list.
 - This node never writes to a connected Trigger Words node. You do not need one.
 - [Save Image Advanced (MooBox)](Save-Image-Advanced) and the MooBox LM usage count read this node like the loader.
 
