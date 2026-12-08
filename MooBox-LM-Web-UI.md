@@ -29,7 +29,7 @@ MooBox LM is on by default; `MOOBOX_MANAGER=0` switches it off.
 
 ## A short tour
 
-The icon bar on the left holds the pages you use most: your libraries, Preset Stacks, Updates and Downloads, then the send tray, Search, Appearance, Settings and Activity. Statistics, Assistant, Diagnostics and Help are in the **More** menu at the bottom of the bar. Hover an icon to see its name. On a phone, everything is in the **More** button of the bottom bar.
+The icon bar on the left holds the pages you use most: your libraries, Preset Stacks, Updates and Downloads, then the send tray (it shows up once you have put something in it), Search, Appearance, Settings and Activity. Statistics, Assistant, Diagnostics and Help are in the **More** menu at the bottom of the bar. Hover an icon to see its name. On a phone, everything is in the **More** button of the bottom bar.
 
 | Page | Address | What it is for |
 | --- | --- | --- |
@@ -56,9 +56,22 @@ The icon bar on the left holds the pages you use most: your libraries, Preset St
   under **More**. Switch the row off in **View**.
 - Turn on **Quick view** (the last button in the toolbar, next to the panel it opens) and click a model to see its picture, base model, folder, size and usage next to the list. Open
   the full details to change its name, base model, tags, notes or picture.
+- In a long list, a round **Back to top** button appears at the bottom right once you have scrolled past one screen.
 - Move, rename and delete models. A delete can be undone.
 - The bar at the bottom shows a running scan, how many models you see, your selection and your downloads. **NSFW shown**
   in that bar hides models with a mature Civitai rating.
+
+### Messages and Activity
+
+MooBox LM tells you what happened with small messages at the bottom of the page. They all have the same width and there are three kinds:
+
+- **Short confirmations**, like "Copied", go away after a few seconds and are not kept.
+- **Results**, like "Model deleted", stay a little longer. A message with **Undo** stays as long as the undo works.
+- **Problems** (errors and warnings) stay until you close them. The **Activity** button in the icon bar then shows a red dot until you open it.
+
+A long task, such as fetching previews, shows as one message with a progress bar and a **Cancel** button, and turns into the result when it is done. The same message twice shows once with a count, like "x3".
+
+**Activity** lists what is running or just finished, then this session's messages, then the history of moves, renames and deletes. **Clear finished** removes the finished tasks and **Clear messages** empties the list of messages. The messages are only kept while the page is open.
 
 ### Send to ComfyUI
 
