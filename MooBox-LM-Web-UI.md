@@ -29,6 +29,8 @@ MooBox LM is on by default; `MOOBOX_MANAGER=0` switches it off.
 
 ## A short tour
 
+The icon bar on the left holds the pages you use most: your libraries, Preset Stacks, Updates and Downloads, then the send tray, Search, Appearance, Settings and Activity. Statistics, Assistant, Diagnostics and Help are in the **More** menu at the bottom of the bar. Hover an icon to see its name. On a phone, everything is in the **More** button of the bottom bar.
+
 | Page | Address | What it is for |
 | --- | --- | --- |
 | LoRAs | `/lm-ui/loras` | Browse and manage your LoRAs, and send them to ComfyUI. |
@@ -43,16 +45,16 @@ MooBox LM is on by default; `MOOBOX_MANAGER=0` switches it off.
 | Downloads | `/lm-ui/downloads` | Your downloads: pause, resume or cancel them. |
 | Updates | `/lm-ui/updates` | Newer versions on Civitai of models you have. The line under the title says when the most recent check ran. |
 | Settings | `/lm-ui/settings` | All settings, backups, where model information is kept, and About. |
-| Statistics | `/lm-ui/stats` | How many models you have and which ones you use most. |
-| Assistant | `/lm-ui/assistant` | Chat with an AI service you set up about your library (optional). |
-| Diagnostics | `/lm-ui/doctor` | Check your setup, repair the model list, make a support file. |
+| Statistics | `/lm-ui/stats` | How many models you have and which ones you use most. In the **More** menu. |
+| Assistant | `/lm-ui/assistant` | Chat with an AI service you set up about your library (optional). In the **More** menu. |
+| Diagnostics | `/lm-ui/doctor` | Check your setup, repair the model list, make a support file. In the **More** menu. |
 
 ### The library pages
 
 - Cards or a list, browse by folder, filter by base model or tag, sort by name, date, size or how often you use a model.
 - A row of **base model** chips (with the number of models each) sits above the grid. Click one to filter; the rest are
   under **More**. Switch the row off in **View**.
-- Turn on **Quick view** and click a model to see its picture, base model, folder, size and usage next to the list. Open
+- Turn on **Quick view** (the last button in the toolbar, next to the panel it opens) and click a model to see its picture, base model, folder, size and usage next to the list. Open
   the full details to change its name, base model, tags, notes or picture.
 - Move, rename and delete models. A delete can be undone.
 - The bar at the bottom shows a running scan, how many models you see, your selection and your downloads. **NSFW shown**
