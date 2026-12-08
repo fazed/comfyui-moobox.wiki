@@ -8,4 +8,4 @@ By default, each model gets a small information file (`.metadata.json`) and a pr
 
 To go back, choose **Next to the models** and move the files again.
 
-Note: the previews in the list of the MooBox loader nodes are the picture next to the model file (`name.preview.png`, `name.jpg` and so on). Previews kept in the one-folder layout are not shown there.
+Note: the MooBox loader nodes show the previews from either layout. For a model whose preview is a video they show a still picture (`name.poster.jpeg`), which **Fetch missing previews** downloads from Civitai.

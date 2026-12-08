@@ -37,8 +37,11 @@ the native node:
 
 ## Tips and pitfalls
 
-- The preview is the picture next to the model file (`name.preview.png`, `name.jpg` and so on). Previews kept in MooBox
-  LM's one-folder metadata layout are not shown here. A model without a picture shows an empty frame.
+- The preview is the picture MooBox LM keeps for the model: next to the model file (`name.preview.png`, `name.jpg` and so
+  on) or in its one-folder metadata layout. A model without a picture shows an empty frame.
+- If a model's preview is a video, the list shows a still picture of it instead (`name.poster.jpeg`). Get it with
+  **Tools > Fetch missing previews** in MooBox LM, or a metadata refresh: both download the still from Civitai for models
+  that only have a video. MooBox LM itself keeps showing the video.
 - Without MooBox LM (`MOOBOX_MANAGER=0`) the picker button is hidden; the list and its previews still work.
 - Press R (Refresh) in ComfyUI to update the list after adding files.
 - MooBox LM's **Show only SFW content** and **Blur mature previews** settings apply to the list and the picker; a model
