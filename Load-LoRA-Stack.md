@@ -27,7 +27,8 @@ without MooBox LM and gives the same result later.
 1. In MooBox LM open **Preset Stacks**, make a stack and add LoRAs. Use **Add to preset stack** in a LoRA's menu, or
    **Save as preset stack** in the send tray.
 2. Open a row's **words** to switch trigger word groups and single words on or off. Every change is saved at once.
-3. In ComfyUI add Load LoRA Stack and press **Choose**, then wire it up in one of the two ways below.
+3. In ComfyUI add Load LoRA Stack and press **Choose**, then wire it up in one of the two ways below. Choosing or refreshing marks the
+   stack as used, for the order **Last used** (see [Preset stacks](MooBox-LM-Web-UI#preset-stacks) for filters, pins and tags).
 4. Press **Refresh from MooBox LM** after you changed the stack; the node does not change before that. **Edit** opens the
    stack in MooBox LM in a new tab.
 

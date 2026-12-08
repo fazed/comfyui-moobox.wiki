@@ -41,7 +41,7 @@ MooBox LM is on by default; `MOOBOX_MANAGER=0` switches it off.
 | Preset Stacks | `/lm-ui/stacks` | Named sets of LoRAs with their strengths and trigger word choices. Send a whole set to a loader or use it with [Load LoRA Stack](Load-LoRA-Stack). |
 | Search | `/lm-ui/search` | Search results from all your models and recipes. Press `/` anywhere to search. |
 | Downloads | `/lm-ui/downloads` | Your downloads: pause, resume or cancel them. |
-| Updates | `/lm-ui/updates` | Newer versions on Civitai of models you have. |
+| Updates | `/lm-ui/updates` | Newer versions on Civitai of models you have. The line under the title says when the most recent check ran. |
 | Settings | `/lm-ui/settings` | All settings, backups, where model information is kept, and About. |
 | Statistics | `/lm-ui/stats` | How many models you have and which ones you use most. |
 | Assistant | `/lm-ui/assistant` | Chat with an AI service you set up about your library (optional). |
@@ -76,6 +76,26 @@ A recipe is a picture together with how it was made. Pictures saved with
 needs: open **Recipes**, click **Import** and choose the picture. Later, **Send to ComfyUI** puts its LoRAs back in your
 loader, or **Load workflow in ComfyUI** opens the saved workflow in a new tab (this needs the workflow inside the picture,
 which only Save Image Advanced embeds).
+
+### Preset stacks
+
+A preset stack is a named set of LoRAs with a model strength, a CLIP strength, an on/off switch and the trigger words you want on
+for each LoRA. Make one with **New stack**, with **Add to preset stack** in the menu of a LoRA or a selection, or with **Save as
+preset stack** in the send tray. The list is on the left, the editor on the right.
+
+- **Many stacks.** **Filter stacks...** narrows the list while you type (every word you type must be in the name or in a tag). Down
+  moves into the list, Up, Down, Home and End walk through it, Enter opens a stack and Escape clears the filter. Sort by **Name**,
+  **Last used**, **Last edited** or **Most LoRAs**; the page remembers your choice and the stack you had open.
+- **Pins and tags.** The star in a row (or **Pin** in the editor) keeps a stack at the top in every order; the star button in the
+  list shows only the pinned ones. Add up to 20 tags in the editor header (Enter or a comma); the tag button in the list shows the
+  tags with their counts, and choosing two tags shows only the stacks that have both.
+- **Last used.** A stack counts as used when you press **Send to ComfyUI**, or **Choose** or **Refresh** in a
+  [Load LoRA Stack](Load-LoRA-Stack) node. Stacks never used say **Not used yet** and come last in that order.
+- **Previews.** A row shows up to three small previews of the first LoRAs that are on. They follow the blur and SFW settings.
+- **Trigger words.** Open a row's **words** to switch word groups and single words on or off; every change is saved at once. The
+  bar **Trigger words output** at the bottom of the editor shows the text that the stack gives out; **Copy** copies it.
+- A LoRA that is no longer in the library shows **Not in the library**; the warning button in the list shows only such stacks.
+  Pinning, tagging and using a stack do not count as an edit, so a Load LoRA Stack node does not report **changed in library** for them.
 
 ### Wildcards
 
