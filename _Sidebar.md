@@ -60,3 +60,4 @@
 **MooBox LM**
 
 - [MooBox LM web UI](MooBox-LM-Web-UI)
+- [Preset stacks](MooBox-LM-Web-UI#preset-stacks)

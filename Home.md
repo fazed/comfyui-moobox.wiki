@@ -4,7 +4,8 @@ MooBox is a custom node pack for ComfyUI. It adds two things:
 
 1. **Nodes**: a LoRA loader where you pick trigger words with a click, prompt helpers with tag suggestions, wildcards,
    seeds, image compare, previews, samplers and image saving with metadata.
-2. **MooBox LM**: a library for your models that opens in its own browser tab. See [MooBox LM web UI](MooBox-LM-Web-UI).
+2. **MooBox LM**: a library for your models that opens inside ComfyUI (as an overlay or a sidebar panel) or in a browser tab, with
+   [preset stacks](MooBox-LM-Web-UI#preset-stacks): named sets of LoRAs and trigger words you load with one node. See [MooBox LM web UI](MooBox-LM-Web-UI).
 
 MooBox LM is on by default. You can switch it off with the environment variable `MOOBOX_MANAGER=0`, and every node keeps
 working without it.
@@ -32,6 +33,7 @@ The category is the folder in ComfyUI's node menu. The node ID is the name you u
 | [LoRA Loader (MooBox)](LoRA-Loader) | MooBox/LoRA | `MooBoxLoraLoader` | Loads any number of LoRAs and passes on their trigger words. |
 | [Trigger Words (MooBox)](Trigger-Words) | MooBox/LoRA | `MooBoxTriggerWords` | Click trigger words on or off and give them a weight. |
 | [LoRA Loader + Triggers (MooBox)](LoRA-Loader-Triggers) | MooBox/LoRA | `MooBoxLoraTriggers` | The loader and the trigger words in one node. |
+| [Load LoRA Stack (MooBox)](Load-LoRA-Stack) | MooBox/LoRA | `MooBoxLoraStackLoader` | Loads a preset stack from MooBox LM: its LoRAs, strengths and the trigger words you chose. |
 | [Image Compare (MooBox)](Image-Compare) | MooBox/LoRA | `MooBoxImageCompare` | Compares two pictures side by side, with a slider, blended, as a difference or blinking. |
 | [Tag Prompt (MooBox)](Tag-Prompt) | MooBox/Prompt | `MooBoxTagPrompt` | Tags with suggestions; the output is tidy and has no duplicates. |
 | [Tag + Text Prompt (MooBox)](Tag-Text-Prompt) | MooBox/Prompt | `MooBoxTagTextPrompt` | Tags plus a normal sentence, in the order you choose. |
@@ -63,6 +65,7 @@ The category is the folder in ComfyUI's node menu. The node ID is the name you u
 - [Tag autocomplete](Tag-Autocomplete)
 - [Wildcards](Wildcards): lists, syntax and the editor in MooBox LM.
 - [MooBox LM web UI](MooBox-LM-Web-UI)
+- [Preset stacks](MooBox-LM-Web-UI#preset-stacks) and the [Load LoRA Stack](Load-LoRA-Stack) node
 - [Troubleshooting and FAQ](Troubleshooting)
 
 ### Advanced
