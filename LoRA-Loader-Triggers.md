@@ -29,8 +29,11 @@ own trigger words as pills. Click them on or off, give them a weight or type you
    words (one trained-words entry with commas) has its own switch and **Group** weight.
 4. **+ word** opens a field with tag suggestions. Enter adds the word to that LoRA; **×** removes a word you added. Words
    from the metadata stay.
-5. **Output** at the bottom shows the text the node sends, with a copy button and the number of LoRAs and words that are on.
-6. Connect `trigger_words` to the `trigger_words` input of [Prompt Encode (MooBox)](Prompt-Encode).
+5. The eye button on a card hides or shows that LoRA's words in the node. Hidden words keep their choices and are still
+   output. A card whose eye button you have not used follows the setting **Hide trigger words by default** (below).
+6. **Output** at the bottom shows the text the node sends, with a copy button and the number of LoRAs and words that are on.
+   The arrow next to it folds the panel to its heading line; the node remembers that.
+7. Connect `trigger_words` to the `trigger_words` input of [Prompt Encode (MooBox)](Prompt-Encode).
 
 ## Example
 
@@ -46,6 +49,8 @@ If a second LoRA is switched off on its card, its words are dimmed and left out 
 
 ## Tips and pitfalls
 
+- **Settings > MooBox > LoRA Loader + Triggers > Hide trigger words by default** (on by default): cards you have not touched show
+  no words until you use their eye button. Switching it updates open nodes at once. Cards you did choose for keep their choice.
 - `default_active` is **on** here (it is off in the separate Trigger Words node).
 - The choices are stored per LoRA in the `loras` value, so removing a LoRA forgets them.
 - An entry saved without words gets the words read from its file after the first run.

@@ -9,7 +9,7 @@ Decode. A union ControlNet tile lock is optional.
 | Input | Type | Default | What it does |
 | --- | --- | --- | --- |
 | `image` | IMAGE | | The picture to upscale. |
-| `enabled` | boolean | on | Off: the picture passes through unchanged. |
+| `upscale` | boolean | on | Off: skips the upscale model and `scale_by`; `refine` still runs when it is on. With `refine` off too, the picture passes through unchanged. |
 | `upscale_model` | choice | | An upscale model from ComfyUI's `upscale_models` folder. |
 | `scale_by` | FLOAT | 0.5 | Applied after the upscale model. 0.5 turns a 4x model into 2x. |
 | `upscale_method` | choice: `nearest-exact`, `bilinear`, `area`, `bicubic`, `lanczos` | `lanczos` | Method for `scale_by`. |
@@ -58,8 +58,11 @@ Typical settings for the refine pass, not a tested result: the defaults (`steps`
 
 ## Tips and pitfalls
 
-- Inputs a setting does not use are not evaluated: with `enabled` off nothing runs, with `refine` off the model,
+- Inputs a setting does not use are not evaluated: with `upscale` off the upscale model is not loaded, with `refine` off the model,
   conditioning, VAE and ControlNet are skipped.
+- `upscale` replaced `enabled` in 0.3.0, in the same place, so saved values do not shift. A node saved with `enabled` off now has
+  `upscale` off and still refines: switch `refine` off as well, or bypass the node. A prompt sent through the API must send
+  `upscale` instead of `enabled`. The [converter](Convert-Old-Workflows) fills `upscale` with the old `enabled` value too.
 - The tile lock needs both a connected `control_net` and `tile_strength` above 0. With only one of them it is skipped
   without an error.
 - The tile lock is ComfyUI's Set Union ControlNet Type `tile` plus Apply ControlNet on the scaled picture, applied to the
