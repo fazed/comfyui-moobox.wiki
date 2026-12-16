@@ -30,7 +30,8 @@ without MooBox LM and gives the same result later.
 3. In ComfyUI add Load LoRA Stack and press **Choose**, then wire it up in one of the two ways below. Choosing or refreshing marks the
    stack as used, for the order **Last used** (see [Preset stacks](MooBox-LM-Web-UI#preset-stacks) for filters, pins and tags).
 4. Press **Refresh from MooBox LM** after you changed the stack; the node does not change before that. **Edit** opens the
-   stack in MooBox LM in a new tab.
+   stack in MooBox LM, the way **Settings > MooBox > MooBox LM > The MooBox LM button opens** says (overlay, sidebar panel or
+   browser tab); a middle or Ctrl/Cmd click always gives a browser tab.
 
 ### A. The stack node loads the LoRAs
 

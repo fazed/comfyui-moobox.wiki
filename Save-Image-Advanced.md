@@ -45,7 +45,8 @@ It can also embed the ComfyUI workflow, and you can preview first and save later
   counts, so hires and detailer passes do not replace the base pass. Seed, steps, CFG, sampler and scheduler always come
   from that sampler.
 - **Prompt texts** through the encoders, including [Prompt Encode](Prompt-Encode), [Trigger Words](Trigger-Words),
-  [Tag Prompt](Tag-Prompt), [Tag + Text Prompt](Tag-Text-Prompt) and [Illustrious Tags](Illustrious-Tags). A seed that
+  [Tag Prompt](Tag-Prompt), [Tag + Text Prompt](Tag-Text-Prompt), [Illustrious Tags](Illustrious-Tags) and
+  [Anima Prompt](Anima-Prompt). A seed that
   comes from [Seeds](Seeds) is read as well.
 - **Clip skip** from CLIP Set Last Layer.
 - **LoRAs** from ComfyUI's LoRA loader, the MooBox loaders, other common loader and stacker nodes, rgthree's Power Lora

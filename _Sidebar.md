@@ -16,6 +16,7 @@
 - [Tag Prompt](Tag-Prompt)
 - [Tag + Text Prompt](Tag-Text-Prompt)
 - [Illustrious Tags](Illustrious-Tags)
+- [Anima Prompt](Anima-Prompt)
 - [Prompt Encode](Prompt-Encode)
 - [Wildcards node](Wildcards-Node)
 

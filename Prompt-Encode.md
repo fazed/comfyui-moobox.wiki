@@ -50,7 +50,7 @@ prompt such as `lowres, bad hands`; Krea 2 uses `zero out` and leaves `negative_
 ## Works well with
 
 - [Trigger Words (MooBox)](Trigger-Words), [LoRA Loader (MooBox)](LoRA-Loader), [LoRA Loader + Triggers (MooBox)](LoRA-Loader-Triggers)
-- [Tag Prompt](Tag-Prompt), [Illustrious Tags](Illustrious-Tags), [Wildcards](Wildcards-Node) as the source of `text`.
+- [Tag Prompt](Tag-Prompt), [Illustrious Tags](Illustrious-Tags), [Anima Prompt](Anima-Prompt), [Wildcards](Wildcards-Node) as the source of `text`.
 - [Two-Stage Sampler (MooBox)](Two-Stage-Sampler) and [Union ControlNet Stack (MooBox)](Union-ControlNet-Stack).
 
 ## Node ID and API use

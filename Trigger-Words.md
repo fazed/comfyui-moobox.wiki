@@ -23,7 +23,7 @@ or off, and make a group or a word stronger or weaker. The output is the text of
 3. Click a group to switch it on or off. Click a single word to switch only that word. Change the group weight if you
    like.
 4. Connect `filtered_trigger_words` to the `trigger_words` input of [Prompt Encode (MooBox)](Prompt-Encode) or
-   [Illustrious Tags (MooBox)](Illustrious-Tags).
+   [Illustrious Tags (MooBox)](Illustrious-Tags) or [Anima Prompt (MooBox)](Anima-Prompt).
 
 ## Example
 

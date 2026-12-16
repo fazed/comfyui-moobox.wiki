@@ -9,15 +9,21 @@ restart ComfyUI and look for an error about `comfyui-moobox` in the ComfyUI wind
 
 **The MooBox LM overlay or sidebar panel stays empty.**
 Behind a reverse proxy, the proxy may forbid pages in a frame (`X-Frame-Options: DENY` or a `frame-ancestors 'none'` policy). Allow the same origin there,
-or set **Settings > MooBox > MooBox LM > The MooBox LM button opens** to **New tab**.
+or set **Settings > MooBox > MooBox LM > The MooBox LM button opens** to **New tab**. The links to MooBox LM on nodes follow that setting too.
 
 **"No LoRA node found in an open ComfyUI workflow".**
 Open a workflow with a [LoRA Loader (MooBox)](LoRA-Loader) that is not bypassed. Click into its tab and send again. Or use
 **Copy LoRA syntax** instead.
 
 **A model or folder is missing.**
-Check your folders in MooBox LM's Settings, then press **Refresh**. After adding an extra folder, restart ComfyUI. If the
-list still looks wrong, use **Diagnostics** to repair it.
+Check your folders in MooBox LM's Settings, then press **Refresh**. An extra folder is picked up when you save it; MooBox LM
+lists its models, but ComfyUI's own loader nodes do not look in it. If the list still looks wrong, use **Diagnostics** to repair it.
+
+**A checkpoint is missing from Load Checkpoint (MooBox).**
+The list holds only checkpoints whose header shows a text encoder and a VAE, because without them the node would pass on
+`None` and the next node fails with "clip input is invalid: None". A file that holds only the diffusion model (most Anima
+files) is listed in [Load Combined (MooBox)](Load-Combined) instead, or load it with ComfyUI's own Load Checkpoint. A
+workflow saved with such a checkpoint shows "Incomplete checkpoint" on the node; the tooltip names what is missing.
 
 **"Host not allowed" when you open ComfyUI through a web address with a name.**
 MooBox LM only answers to addresses it trusts. Add that name with the environment variable `MOOBOX_ALLOWED_HOSTS`

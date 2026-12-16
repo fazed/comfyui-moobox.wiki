@@ -38,6 +38,7 @@ The category is the folder in ComfyUI's node menu. The node ID is the name you u
 | [Tag Prompt (MooBox)](Tag-Prompt) | MooBox/Prompt | `MooBoxTagPrompt` | Tags with suggestions; the output is tidy and has no duplicates. |
 | [Tag + Text Prompt (MooBox)](Tag-Text-Prompt) | MooBox/Prompt | `MooBoxTagTextPrompt` | Tags plus a normal sentence, in the order you choose. |
 | [Illustrious Tags (MooBox)](Illustrious-Tags) | MooBox/Prompt | `MooBoxIllustriousTags` | Puts tags in the order Illustrious models expect. |
+| [Anima Prompt (MooBox)](Anima-Prompt) | MooBox/Prompt | `MooBoxAnimaPrompt` | A prompt for Anima: tags in the order it expects, artists as `@name`, then your sentences. |
 | [Prompt Encode (MooBox)](Prompt-Encode) | MooBox/Prompt | `MooBoxPromptEncode` | Turns prompt and trigger words into positive and negative conditioning. |
 | [Wildcards (MooBox)](Wildcards-Node) | MooBox/Prompt | `MooBoxWildcards` | Fills in `__name__` from your wildcard lists and picks from `{this\|that}`. |
 | [Seeds (MooBox)](Seeds) | MooBox/Utility | `MooBoxSeeds` | Up to 16 seeds: fixed, counting up, counting down or random. |

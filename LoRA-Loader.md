@@ -34,7 +34,9 @@ MooBox LM running you also get pictures, details and the **Add** picker.
 5. Optional: connect `trigger_words` to [Trigger Words (MooBox)](Trigger-Words) to choose which words go into the prompt.
 
 With MooBox LM running, each row also has an info button with the LoRA's details (overview, description, notes) and
-**Manager** / **Full details** links that open the LoRA in MooBox LM in a new tab.
+**Manager** / **Full details** links that open the LoRA in MooBox LM. They follow **Settings > MooBox > MooBox LM > The MooBox
+LM button opens**: the overlay or the sidebar panel on that page, or a browser tab. A middle or Ctrl/Cmd click always
+gives a browser tab. The ComfyUI tab itself is not changed.
 
 ## Example
 
